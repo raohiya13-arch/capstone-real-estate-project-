@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HomeNest - Find Your Perfect Property</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="HomeNest home">
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 11v10h6v-6h6v6h6V11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span>HomeNest</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#agents">Agents</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="auth">
+      <a href="#contact" class="login">Log in</a>
+      <a href="#contact" class="pill dark">Sign up</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <img class="hero-img" src="images/hero.svg" alt="Modern glass and stone house with a pool at sunset by the sea">
+      <div class="hero-text">
+        <h1>Find Your<br>Perfect Property</h1>
+        <p>Explore verified houses, apartments and villas from trusted owners and agents across the city.</p>
+        <a class="pill dark" href="#properties">Search now</a>
+      </div>
+
+      <!-- Search bar (visual only) -->
+      <form class="search" aria-label="Quick property search">
+        <div><label for="s-city">Location</label>
+          <select id="s-city"><option>Gurugram</option><option>Noida</option><option>Delhi</option></select></div>
+        <div><label for="s-type">Type</label>
+          <select id="s-type"><option>Villa</option><option>Apartment</option><option>House</option></select></div>
+        <div><label for="s-budget">Budget</label>
+          <select id="s-budget"><option>Under ₹50 Lakh</option><option>₹50 Lakh - ₹1 Cr</option><option>Above ₹1 Cr</option></select></div>
+        <button type="button" class="pill dark">Search</button>
+      </form>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats" aria-label="Our numbers">
+      <ul>
+        <li><strong>1,200+</strong> Properties listed</li>
+        <li><strong>850+</strong> Happy families</li>
+        <li><strong>40+</strong> Expert agents</li>
+        <li><strong>12</strong> Cities covered</li>
+      </ul>
+    </section>
+
+    <!-- ===== PROPERTIES (filters + masonry grid) ===== -->
+    <section class="section" id="properties">
+      <div class="section-head">
+        <h2>Latest Properties</h2>
+        <!-- Filter chips (visual only) -->
+        <form class="chips" aria-label="Property type filter">
+          <label><input type="radio" name="f" checked><span>All</span></label>
+          <label><input type="radio" name="f"><span>Villas</span></label>
+          <label><input type="radio" name="f"><span>Apartments</span></label>
+          <label><input type="radio" name="f"><span>Houses</span></label>
+        </form>
+      </div>
+
+      <div class="grid">
+        <article class="card tall">
+          <img src="images/kitchen.svg" alt="Warm wooden gourmet kitchen with an island and pendant lights">
+          <span class="price">₹1.2 Cr</span>
+          <button class="fav" aria-label="Save Gourmet Kitchen Villa">&#9825;</button>
+          <div class="info"><h3>Gourmet Kitchen Villa</h3><p>Sector 45, Gurugram</p><ul><li>4 Beds</li><li>3 Baths</li><li>2800 sqft</li></ul></div>
+        </article>
+
+        <article class="card tall">
+          <img src="images/pool.svg" alt="Infinity pool overlooking the sea at sunset">
+          <span class="price">₹1.8 Cr</span>
+          <button class="fav" aria-label="Save Infinity Pool Villa">&#9825;</button>
+          <div class="info"><h3>Infinity Pool Villa</h3><p>Golf Course Road, Gurugram</p><ul><li>5 Beds</li><li>5 Baths</li><li>4200 sqft</li></ul></div>
+        </article>
+
+        <article class="card short">
+          <img src="images/living.svg" alt="Bright living room with a blue sofa and a large sunset window">
+          <span class="price">₹78 Lakh</span>
+          <button class="fav" aria-label="Save Sunset Living Flat">&#9825;</button>
+          <div class="info"><h3>Sunset Living Flat</h3><p>Sector 62, Noida</p><ul><li>3 Beds</li><li>2 Baths</li></ul></div>
+        </article>
+
+        <article class="card tall">
+          <img src="images/garden.svg" alt="Garden terrace with palm trees and pink flowers beside a modern house">
+          <span class="price">₹95 Lakh</span>
+          <button class="fav" aria-label="Save Garden Terrace Home">&#9825;</button>
+          <div class="info"><h3>Garden Terrace Home</h3><p>Greater Noida</p><ul><li>3 Beds</li><li>3 Baths</li><li>2000 sqft</li></ul></div>
+        </article>
+
+        <article class="card short">
+          <img src="images/city.svg" alt="Tall apartment towers lit up at dusk">
+          <span class="price">₹55 Lakh</span>
+          <button class="fav" aria-label="Save Skyline Apartment">&#9825;</button>
+          <div class="info"><h3>Skyline Apartment</h3><p>Dwarka, Delhi</p><ul><li>2 Beds</li><li>2 Baths</li></ul></div>
+        </article>
+
+        <article class="card short">
+          <img src="images/villa.svg" alt="White two-storey villa with a green lawn and trees">
+          <span class="price">₹1.4 Cr</span>
+          <button class="fav" aria-label="Save White Lawn Villa">&#9825;</button>
+          <div class="info"><h3>White Lawn Villa</h3><p>Sohna Road, Gurugram</p><ul><li>4 Beds</li><li>3 Baths</li></ul></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED PROPERTY + GALLERY ===== -->
+    <section class="section soft" id="featured">
+      <div class="featured">
+        <div class="gallery">
+          <figure class="main-photo"><img src="images/pool.svg" alt="Infinity pool at sunset, main photo"><figcaption>Infinity Pool</figcaption></figure>
+          <figure><img src="images/kitchen.svg" alt="Kitchen thumbnail"><figcaption>Kitchen</figcaption></figure>
+          <figure><img src="images/living.svg" alt="Living room thumbnail"><figcaption>Living Room</figcaption></figure>
+          <figure><img src="images/garden.svg" alt="Garden thumbnail"><figcaption>Garden</figcaption></figure>
+        </div>
+        <article class="details">
+          <p class="tag">Featured Listing</p>
+          <h2>Infinity Pool Villa</h2>
+          <p class="big-price">₹1.8 Cr</p>
+          <p>A sea-facing villa with floor-to-ceiling glass, a private infinity pool and an open kitchen made for family evenings.</p>
+          <ul class="specs">
+            <li>5 Bedrooms</li><li>5 Bathrooms</li><li>4200 sqft</li><li>Private Pool</li><li>2 Car Parking</li><li>24x7 Security</li>
+          </ul>
+          <a class="pill dark" href="#contact">Book a visit</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== AGENTS ===== -->
+    <section class="section" id="agents">
+      <h2>Meet Our Agents</h2>
+      <div class="agents">
+        <article class="agent">
+          <img src="images/agent1.svg" alt="Avatar with the letter R for agent Riya Sharma">
+          <div><h3>Riya Sharma</h3><p>Senior Agent, Gurugram</p><a href="tel:+919876543210">+91 98765 43210</a></div>
+        </article>
+        <article class="agent">
+          <img src="images/agent2.svg" alt="Avatar with the letter A for agent Arjun Mehta">
+          <div><h3>Arjun Mehta</h3><p>Property Advisor, Noida</p><a href="tel:+919876500001">+91 98765 00001</a></div>
+        </article>
+        <article class="agent">
+          <img src="images/agent3.svg" alt="Avatar with the letter N for agent Neha Verma">
+          <div><h3>Neha Verma</h3><p>Rental Expert, Delhi</p><a href="tel:+919876500002">+91 98765 00002</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== FAQ + CONTACT ===== -->
+    <section class="section soft" id="contact">
+      <div class="contact-wrap">
+        <div>
+          <h2>Let's talk about your dream home</h2>
+          <details open>
+            <summary>How do I book a site visit?</summary>
+            <p>Send the form and our agent will call you within one day.</p>
+          </details>
+          <details>
+            <summary>Are the listings verified?</summary>
+            <p>Yes, our team checks every property before it goes live.</p>
+          </details>
+          <details>
+            <summary>Is browsing free?</summary>
+            <p>Yes, searching and saving properties is completely free.</p>
+          </details>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Hiya Rao" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+          <label for="interest">I want to</label>
+          <select id="interest" name="interest"><option>Buy a property</option><option>Rent a property</option><option>Sell my property</option></select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us what you are looking for" required></textarea>
+          <button type="submit" class="pill dark">Send enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p class="brand-foot">HomeNest</p>
+    <ul class="foot-links">
+      <li><a href="#properties">Properties</a></li>
+      <li><a href="#agents">Agents</a></li>
+      <li><a href="mailto:hello@homenest.example">hello@homenest.example</a></li>
+    </ul>
+    <ul class="social">
+      <li><a href="#" aria-label="Facebook"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8V6c0-1 .3-1.5 1.6-1.5H17V1h-3c-3 0-4.5 2-4.5 4.5V8H7v3.5h2.5V23H14V11.5h2.8L17 8z"/></svg></a></li>
+      <li><a href="#" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a></li>
+      <li><a href="#" aria-label="X"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" d="M4 4l16 16M20 4L4 20"/></svg></a></li>
+    </ul>
+    <p class="copy">&copy; 2026 HomeNest. Made by Hiya Rao.</p>
+  </footer>
+</body>
+</html>
